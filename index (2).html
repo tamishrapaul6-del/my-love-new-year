@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe3ee">
+  <title>For My Love ❤️</title>
+  <style>
+    :root{--pink:#f7a9c4;--deep:#8f3d62;--cream:#fff8fb;--ink:#54283e}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:linear-gradient(145deg,#fff3f7,#ffe0ec 55%,#fff8fb);overflow-x:hidden}
+    .screen{min-height:100svh;display:flex;align-items:center;justify-content:center;padding:28px 18px;position:relative}
+    .hero{ text-align:center;max-width:680px}
+    .eyebrow{letter-spacing:4px;text-transform:uppercase;font:12px Arial,sans-serif;color:#a85d7b}
+    h1{font-size:clamp(42px,10vw,76px);line-height:1.04;margin:18px 0;color:#9b4269}
+    h2{font-size:clamp(30px,7vw,48px);color:#9b4269;margin:0 0 14px}
+    p{font-size:18px;line-height:1.7}
+    .sub{max-width:480px;margin:0 auto 28px}
+    button,.button{border:0;border-radius:999px;padding:15px 25px;background:linear-gradient(120deg,#d86f9b,#a84976);color:white;font-size:16px;box-shadow:0 9px 24px #b85b8238;cursor:pointer;text-decoration:none;display:inline-block}
+    button:active{transform:scale(.98)}
+    .heart{font-size:30px;animation:beat 1.4s infinite}
+    @keyframes beat{50%{transform:scale(1.18)}}
+    .floating{position:absolute;color:#e58bad;opacity:.45;animation:float 7s ease-in-out infinite;pointer-events:none}
+    .f1{top:12%;left:9%;font-size:32px}.f2{right:10%;top:25%;font-size:24px;animation-delay:1s}.f3{bottom:12%;left:17%;font-size:25px;animation-delay:2s}
+    @keyframes float{50%{transform:translateY(-22px) rotate(12deg)}}
+    section{padding:76px 18px;text-align:center}
+    .wrap{max-width:900px;margin:auto}
+    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:28px auto;max-width:760px}
+    .photo{background:#fff;padding:9px 9px 30px;border-radius:8px;box-shadow:0 7px 22px #9b42691c;transform:rotate(-1deg)}
+    .photo:nth-child(even){transform:rotate(1.5deg)}
+    .photo img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:#f8d7e4;border-radius:4px}
+    .photo span{display:block;font:13px Arial,sans-serif;color:#9b4269;margin-top:9px}
+    .note{background:#fff9fc;border:1px solid #f5c6d8;border-radius:22px;padding:28px 24px;max-width:680px;margin:25px auto;box-shadow:0 12px 35px #9b426914}
+    .music{margin:22px auto;max-width:520px;background:#fff9fc;padding:20px;border-radius:18px}
+    audio{width:100%;margin-top:10px}
+    .final{background:linear-gradient(150deg,#f9c4d8,#fceaf1)}
+    footer{padding:24px;text-align:center;font:12px Arial,sans-serif;color:#9b6480}
+    @media(min-width:650px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  </style>
+</head>
+<body>
+  <main>
+    <section class="screen" id="home">
+      <span class="floating f1">♡</span><span class="floating f2">✦</span><span class="floating f3">♡</span>
+      <div class="hero">
+        <div class="heart">💗</div>
+        <div class="eyebrow">A little surprise, made with love</div>
+        <h1>Happy New Year,<br>My Love!</h1>
+        <p class="sub">Before the year begins, I wanted to remind you how special you are to me. I made a little world just for us.</p>
+        <button onclick="document.querySelector('#memories').scrollIntoView({behavior:'smooth'})">Open your surprise ♡</button>
+      </div>
+    </section>
+
+    <section id="memories">
+      <div class="wrap">
+        <div class="eyebrow">Little moments, big feelings</div>
+        <h2>Our memories 📸</h2>
+        <p>Every picture holds a little piece of my happiness.</p>
+        <div class="gallery">
+          <div class="photo"><img src="photo1.webp" alt="Our memory 1"><span>My favourite moments ♡</span></div>
+          <div class="photo"><img src="photo2.webp" alt="Our memory 2"><span>With you 💗</span></div>
+          <div class="photo"><img src="photo3.jpeg" alt="Our memory 3"><span>Always us</span></div>
+          <div class="photo"><img src="photo4.jpeg" alt="Our memory 4"><span>Little forever</span></div>
+          <div class="photo"><img src="photo5.jpeg" alt="Our memory 5"><span>My happy place</span></div>
+          <div class="photo"><img src="photo6.jpeg" alt="Our memory 6"><span>More memories to come ✨</span></div>
+        </div>
+        <p style="font-size:14px;color:#a66b86">These are our six favourite memories, saved here just for you. ♡</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="eyebrow">Press play when you're ready</div>
+        <h2>A song for you 🎶</h2>
+        <div class="music">
+          <p style="margin:0">Jeena Jeena — Atif Aslam</p>
+          <audio controls preload="none">
+            <source src="jeena-jeena.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+          </audio>
+          <p style="font-size:13px;color:#a66b86;margin-bottom:0">Add a legally obtained audio file named <b>jeena-jeena.mp3</b> beside this page. Otherwise, use the song link you share separately.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="eyebrow">A little note from me</div>
+        <h2>To My Love 💌</h2>
+        <div class="note">
+          <p>Another year is beginning, and one of my biggest wishes is to make more beautiful memories with you.</p>
+          <p>Thank you for being my person, for the smiles, the silly moments, and all the little things that mean so much. I don't know exactly what this year will bring, but I hope we keep choosing each other through it all.</p>
+          <p>Here's to more laughter, more adventures, more hugs, and more us.</p>
+          <p><b>Happy New Year, My Love. I love you. ❤️</b></p>
+          <p style="margin-bottom:0">— Yours, always ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen final">
+      <div class="hero">
+        <div class="heart">💞</div>
+        <h2>One more year.<br>Still you.</h2>
+        <p>And if I get to choose, I'll keep choosing you.</p>
+        <p style="font-size:30px">❤️</p>
+      </div>
+    </section>
+  </main>
+  <footer>Made with love, just for you ♡</footer>
+</body>
+</html>
